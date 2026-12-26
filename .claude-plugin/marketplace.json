@@ -1,0 +1,14 @@
+{
+  "name": "harvey-decision-framework",
+  "description": "The Harvey decision framework for Claude",
+  "owner": {
+    "name": "Shriniketan369"
+  },
+  "plugins": [
+    {
+      "name": "harvey",
+      "source": "./plugins/harvey",
+      "description": "A clear, evidence-sorted, self-tested recommendation on a real decision, with a first move"
+    }
+  ]
+}
